@@ -56,7 +56,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ### Changed
 - [NCL-4387] Update repo driver to work with consolidated hosted repository for builds
-
+- [NCL-4537] There are no artifacts nor dependencies recorded to a build that failed in promotion
 
 ## [1.4.4]
 
