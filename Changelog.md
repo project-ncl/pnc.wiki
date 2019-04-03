@@ -26,8 +26,36 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
-- [NCL-4439]: New generic parameter was introduced. It allow users to specify public repository required by the build
+
+## [Unreleased - !!! branch master !!!]
+
+### Added
+- Added new Rest API
+
+### Changed
+- [NCL-4077] Send revision information to Maitai and Repour on build configuration creation. This helps syncing only the particular revision provided by the user, avoiding potential merge conflicts with other branches that we do not use for building
+- [NCL-4236] Any authenticated user can create/edit/delete stuff. Before it was restricted to authenticated users having 'user' role
+- [NCL-3643] Added NPM-specific identifier format
+- [NCL-4117] Restricted editing of productVersion name when having a closed milestone to keep consistency with external data
+- [NCL-4240] Add DB indexes on md5 and sha1 fields of Artifact model entity
+- [NCL-4300] Fixed updating of brew pushed status
+- [NCL-4282] Add Build to MQ message
+- [NCL-4290] Add Build to Websocket satus update
+- [NCL-4270] Persistent builds ignore successful temporary build when asking whether to rebuild
+- [NCL-4345] Add Pre-alignment SCM Revision
+- [NCL-3804] UI support for NPM build types
+- [NCL-3635] Build Config view rebuild in UI for enhanced performance
+- [NCL-4441] Added REST endpoint to restore a Build Config to a specific audited revision
+
+
+## [Unreleased  - !!! branch v1.4 !!!]
+
+### Added
+- [NCL-4439] New generic parameter was introduced. It allow users to specify public repository required by the build
+- [NCL-4536] Maven artifacts' checksums are now also promoted along with the artifacts for better consistency
+
+### Changed
+- [NCL-4387] Update repo driver to work with consolidated hosted repository for builds
 
 
 ## [1.4.4]
@@ -36,16 +64,15 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-4393] Adds pnc service status visualisations to the UI dashboard
 - [NCL-4392] Expose info about number of building and enqueued builds via REST
 
-
 ### Fixed
 - [NCL-4333] A closed milestone now cannot be set as current via REST API
 - [NCL-4274] Fixed wrong links when using redhat artifacts as dependencies
 - [NCL-4270] Persistent builds succesfully ignore temporary build when asking whether to rebuild
-- [NCL-4218]: Orchestrator must work also if JMS is down
+- [NCL-4218] Orchestrator must work also if JMS is down
 - [NCL-4381] Brew push - make buildRootVersion optional
 
 ### Changed
-- [NCL-4214]: Temporary builds won't be assigned to a milestone anymore
+- [NCL-4214] Temporary builds won't be assigned to a milestone anymore
 
 ## [1.4.3]
 
