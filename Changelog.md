@@ -59,7 +59,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-4537] There are no artifacts nor dependencies recorded to a build that failed in promotion
 
 ### Fixed
-- [NCL-4142]: Fixed automatic deletion of temporary builds
+- [NCL-4142]: Automatic deletion of temporary builds fixed
 
 ## [1.4.4]
 
