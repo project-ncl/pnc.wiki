@@ -53,6 +53,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Added
 - [NCL-4439] New generic parameter was introduced. It allow users to specify public repository required by the build
 - [NCL-4536] Maven artifacts' checksums are now also promoted along with the artifacts for better consistency
+- [NCL-4538] Add new BUILDER_POD_MEMORY Build Config parameter to allow overriding default builder pod memory size
 
 ### Changed
 - [NCL-4387] Update repo driver to work with consolidated hosted repository for builds
