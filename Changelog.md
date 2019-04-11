@@ -63,6 +63,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-4387] Update repo driver to work with consolidated hosted repository for builds
 - [NCL-4537] There are no artifacts nor dependencies recorded to a build that failed in promotion
 - [NCL-4475] Default page size for some UI components increased to 20
+- [NCL-4538] Default memory allocation per builder pod decreased to 4 GiB (was 8 GiB)
 
 ### Fixed
 - [NCL-4142] Automatic deletion of temporary builds fixed
