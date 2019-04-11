@@ -48,19 +48,26 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-4441] Added REST endpoint to restore a Build Config to a specific audited revision
 
 
-## [Unreleased  - !!! branch v1.4 !!!]
+## [Unreleased  - !!! branch v1.5 !!!]
+
+
+## [1.5.0]
 
 ### Added
 - [NCL-4439] New generic parameter was introduced. It allow users to specify public repository required by the build
 - [NCL-4536] Maven artifacts' checksums are now also promoted along with the artifacts for better consistency
 - [NCL-4538] Add new BUILDER_POD_MEMORY Build Config parameter to allow overriding default builder pod memory size
+- [NCL-3308] Reminder to submit generic parameters form added
 
 ### Changed
 - [NCL-4387] Update repo driver to work with consolidated hosted repository for builds
 - [NCL-4537] There are no artifacts nor dependencies recorded to a build that failed in promotion
+- [NCL-4475] Default page size for some UI components increased to 20
 
 ### Fixed
-- [NCL-4142]: Automatic deletion of temporary builds fixed
+- [NCL-4142] Automatic deletion of temporary builds fixed
+- [NCL-4142] Fixed NPE when deletion of non existing temporary build is triggered
+- [NCL-4482] Http post encoding causing log checksum issues
 
 ## [1.4.4]
 
