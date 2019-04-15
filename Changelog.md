@@ -26,8 +26,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+See also other related changelogs:
+* Dependency Analyzer: https://github.com/project-ncl/dependency-analysis/wiki/Changelog
+* Causeway: https://github.com/project-ncl/causeway/wiki/Changelog
+* Repour: https://github.com/project-ncl/repour/wiki/Changelog
 
-## [Unreleased - !!! branch master !!!]
+## [2.0.0-UNRELEASED]
 
 ### Added
 - Added new Rest API
@@ -48,7 +52,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - [NCL-4441] Added REST endpoint to restore a Build Config to a specific audited revision
 
 
-## [Unreleased  - !!! branch v1.5 !!!]
+## [1.5.x-UNRELEASED]
 
 
 ## [1.5.0]
