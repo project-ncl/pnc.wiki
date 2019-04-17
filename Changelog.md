@@ -54,6 +54,8 @@ See also other related changelogs:
 
 ## [1.5.x-UNRELEASED]
 
+### Changed
+- [NCL-4387] Update repo driver to work with consolidated hosted repository for builds
 
 ## [1.5.0]
 
@@ -64,7 +66,6 @@ See also other related changelogs:
 - [NCL-3308] Reminder to submit generic parameters form added
 
 ### Changed
-- [NCL-4387] Update repo driver to work with consolidated hosted repository for builds
 - [NCL-4537] There are no artifacts nor dependencies recorded to a build that failed in promotion
 - [NCL-4475] Default page size for some UI components increased to 20
 - [NCL-4538] Default memory allocation per builder pod decreased to 4 GiB (was 8 GiB)
