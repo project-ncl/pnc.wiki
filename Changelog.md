@@ -60,7 +60,10 @@ See also other related changelogs:
 ### Fixed
 - [NCL-4334] Prevent adding builds to a closed milestone
 
-## [1.5.x-UNRELEASED]
+## [1.5.1]
+
+### Fixed
+- Changelog calculation fix
 
 ## [1.5.0]
 
