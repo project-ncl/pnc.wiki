@@ -51,11 +51,15 @@ See also other related changelogs:
 - [NCL-3635] Build Config view rebuild in UI for enhanced performance
 - [NCL-4441] Added REST endpoint to restore a Build Config to a specific audited revision
 
-
-## [1.5.x-UNRELEASED]
+## [1.6.x-UNRELEASED]
 
 ### Changed
 - [NCL-4387] Update repo driver to work with consolidated hosted repository for builds
+
+### Fixed
+- [NCL-4334] Prevent adding builds to a closed milestone
+
+## [1.5.x-UNRELEASED]
 
 ## [1.5.0]
 
