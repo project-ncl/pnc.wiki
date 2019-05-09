@@ -51,6 +51,7 @@ See also other related changelogs:
 - [NCL-3804] UI support for NPM build types
 - [NCL-3635] Build Config view rebuild in UI for enhanced performance
 - [NCL-4441] Added REST endpoint to restore a Build Config to a specific audited revision
+- [NCL-4484] rsql also accepts unix-like wildcard characters ('*', '?')
 
 ## [1.6.x-UNRELEASED]
 
