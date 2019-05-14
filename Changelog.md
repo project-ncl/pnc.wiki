@@ -55,8 +55,13 @@ See also other related changelogs:
 
 ## [1.6.x-UNRELEASED]
 
+
+### Added
+- [NCL-4652] New field BuildRecord.scmTag, which contains Git tag from which the build was run
+
 ### Changed
 - [NCL-4387] Update repo driver to work with consolidated hosted repository for builds
+- [NCL-4652] BuildRecord.scmRevision now contains only commit ID (not tags/branches)
 
 ### Fixed
 - [NCL-4334] Prevent adding builds to a closed milestone
