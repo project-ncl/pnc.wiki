@@ -36,6 +36,7 @@ See also other related changelogs:
 ### Added
 - Added new Rest API
 - [NCL-4584] Add support for Gradle build type
+- [NCL-4187] Admin endpoints
 
 ### Changed
 - [NCL-4077] Send revision information to Maitai and Repour on build configuration creation. This helps syncing only the particular revision provided by the user, avoiding potential merge conflicts with other branches that we do not use for building
@@ -58,6 +59,7 @@ See also other related changelogs:
 
 ### Added
 - [NCL-4652] New field BuildRecord.scmTag, which contains Git tag from which the build was run
+- [NCL-4187] Admin endpoints
 
 ### Changed
 - [NCL-4387] Update repo driver to work with consolidated hosted repository for builds
