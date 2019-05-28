@@ -54,9 +54,11 @@ See also other related changelogs:
 - [NCL-4441] Added REST endpoint to restore a Build Config to a specific audited revision
 - [NCL-4484] rsql also accepts unix-like wildcard characters ('*', '?')
 
-## [1.6.x-UNRELEASED]
+## [1.7.0] - Unreleased
+### Added
+- [NCL-4568] Stop environment monitor on error
 
-
+## [1.6.0]
 ### Added
 - [NCL-4652] New field BuildRecord.scmTag, which contains Git tag from which the build was run
 - [NCL-4187] Admin endpoints
