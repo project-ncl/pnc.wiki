@@ -58,6 +58,11 @@ See also other related changelogs:
 ### Added
 - [NCL-4568] Stop environment monitor on error
 
+
+### Fixed
+- [NCL-4717]: Fix regular deletion of temporary builds not to hit 5 minutes transaction timeout
+
+
 ## [1.6.0]
 ### Added
 - [NCL-4652] New field BuildRecord.scmTag, which contains Git tag from which the build was run
