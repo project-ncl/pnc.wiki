@@ -57,6 +57,7 @@ See also other related changelogs:
 ## [1.7.0] - Unreleased
 ### Added
 - [NCL-4568] Stop environment monitor on error
+- [NCL-4799] Add flag for Brew Push build reimport
 
 
 ### Fixed
