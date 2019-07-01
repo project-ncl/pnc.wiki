@@ -68,6 +68,7 @@ See also other related changelogs:
 - [NCL-4701] Store scm info on build failure if possible
 - [NCL-4717] Fix regular deletion of temporary builds not to hit 5 minutes transaction timeout
 - [NCL-4823] Use env var ${HOME} to determine home path
+- [NCL-4917] Fix storing and displaying of generic http downloads' paths
 
 ## [1.6.0]
 ### Added
