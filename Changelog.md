@@ -69,6 +69,7 @@ See also other related changelogs:
 - [NCL-4717] Fix regular deletion of temporary builds not to hit 5 minutes transaction timeout
 - [NCL-4823] Use env var ${HOME} to determine home path
 - [NCL-4917] Fix storing and displaying of generic http downloads' paths
+- [NCL-4910] Indy client instances cache is not growing forever, which should avoid running out of maximum thread count
 
 ## [1.6.0]
 ### Added
