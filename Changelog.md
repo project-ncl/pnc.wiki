@@ -58,13 +58,12 @@ See also other related changelogs:
 
 ## [1.7.0]
 ### Added
-- [NCL-4568] Stop environment monitor on error
 - [NCL-4799] Reimport a build to Brew with higher revision only if force is enabled
 - When creating or editing a build configuration, the user can specify the build type, picking MVN for Maven or GRADLE for Gradle builds
 - Added an artifact list view where users can search artifacts and see details
 
 ### Fixed
-- [NCL-4568] Stop env monitor on error
+- [NCL-4568] Stop environment monitor on error
 - [NCL-4654] Fix scmTag paddings 
 - [NCL-4701] Store scm info on build failure if possible
 - [NCL-4717] Fix regular deletion of temporary builds not to hit 5 minutes transaction timeout
