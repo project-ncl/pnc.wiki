@@ -70,6 +70,7 @@ See also other related changelogs:
 - [NCL-4823] Use env var ${HOME} to determine home path
 - [NCL-4917] Fix storing and displaying of generic http downloads' paths
 - [NCL-4910] Indy client instances cache is not growing forever, which should avoid running out of maximum thread count
+- [NCL-3992] Empty string in externalUrl of RepositoryConfiguration is now taken as null to avoid ContraintViolation in database 
 
 ## [1.6.0]
 ### Added
