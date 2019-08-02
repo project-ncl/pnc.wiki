@@ -56,6 +56,10 @@ See also other related changelogs:
 - [NCL-4484] rsql also accepts unix-like wildcard characters ('*', '?')
 - [NCL-4387] Update repo driver to work with consolidated hosted repository for builds
 
+## [1.7.2-UNRELEASED]
+### Fixed
+- [NCL-5014] Shutdown Timer threads when closing Indy client to free resources properly
+
 ## [1.7.0]
 ### Added
 - [NCL-4799] Reimport a build to Brew with higher revision only if force is enabled
