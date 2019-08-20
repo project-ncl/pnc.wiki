@@ -61,6 +61,7 @@ See also other related changelogs:
 
 ### Changed
 - [NCL-4387] Update repo driver to work with consolidated hosted repository for builds
+- [NCL-5091] Added support to track NPM dependencies to allow usage of Indy instead of Sinopia for NPM builds
 
 ## [1.7.0]
 ### Added
