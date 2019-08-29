@@ -59,6 +59,7 @@ See also other related changelogs:
 ## [1.7.2-UNRELEASED]
 ### Fixed
 - [NCL-5014] Shutdown Timer threads when closing Indy client to free resources properly
+- [NCL-5110] Backported fix to issue where UI breaks browser back button when traversing certain states.
 
 ### Changed
 - [NCL-4387] Update repo driver to work with consolidated hosted repository for builds
