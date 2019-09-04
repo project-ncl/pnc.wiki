@@ -56,7 +56,9 @@ See also other related changelogs:
 - [NCL-4484] rsql also accepts unix-like wildcard characters ('*', '?')
 - [NCL-4888] Change EXECUTION_ROOT_NAME parameter name to BREW_BUILD_NAME
 
-## [1.7.2-UNRELEASED]
+## [1.7.3-UNRELEASED]
+
+## [1.7.2]
 ### Fixed
 - [NCL-5014] Shutdown Timer threads when closing Indy client to free resources properly
 - [NCL-5110] Backported fix to issue where UI breaks browser back button when traversing certain states.
