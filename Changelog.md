@@ -57,6 +57,8 @@ See also other related changelogs:
 - [NCL-4888] Change EXECUTION_ROOT_NAME parameter name to BREW_BUILD_NAME
 
 ## [1.7.3-UNRELEASED]
+### Fixed
+- [NCL-5124] Fix download url for NPM dependencies 
 
 ## [1.7.2]
 ### Fixed
