@@ -60,8 +60,13 @@ See also other related changelogs:
 ### Added
 - [NCL-5107] Add more user logs about build promotion progress
 
+## [1.7.3]
+### Added
+- Handle NPM uploads when collecting results from repositroy
+
 ### Fixed
 - [NCL-5124] Fix download url for NPM dependencies 
+- [NCL-5129] Fix processing NPM scoped downloads
 
 ## [1.7.2]
 ### Fixed
