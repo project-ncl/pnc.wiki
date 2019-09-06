@@ -56,7 +56,10 @@ See also other related changelogs:
 - [NCL-4484] rsql also accepts unix-like wildcard characters ('*', '?')
 - [NCL-4888] Change EXECUTION_ROOT_NAME parameter name to BREW_BUILD_NAME
 
-## [1.7.3-UNRELEASED]
+## [1.8.0-UNRELEASED]
+### Added
+- [NCL-5107] Add more user logs about build promotion progress
+
 ### Fixed
 - [NCL-5124] Fix download url for NPM dependencies 
 
