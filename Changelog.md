@@ -61,6 +61,8 @@ See also other related changelogs:
 - [NCL-5107] Add more user logs about build promotion progress
 
 ## [1.7.4-UNRELEASED]
+### Fixed
+- [NCL-5145] Fix showing promotion validation errors for temporary builds
 
 ## [1.7.3]
 ### Added
