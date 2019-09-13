@@ -63,10 +63,11 @@ See also other related changelogs:
 ## [1.7.4-UNRELEASED]
 ### Fixed
 - [NCL-5145] Fix showing promotion validation errors for temporary builds
+- [NCL-5150] Fix processing of scoped paths in NPM downloads 
 
 ## [1.7.3]
 ### Added
-- Handle NPM uploads when collecting results from repositroy
+- Handle NPM uploads when collecting results from repository
 
 ### Fixed
 - [NCL-5124] Fix download url for NPM dependencies 
