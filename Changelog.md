@@ -60,7 +60,9 @@ See also other related changelogs:
 ### Added
 - [NCL-5107] Add more user logs about build promotion progress
 
-## [1.7.4-UNRELEASED]
+## [1.7.5-UNRELEASED]
+
+## [1.7.4]
 ### Fixed
 - [NCL-5145] Fix showing promotion validation errors for temporary builds
 - [NCL-5150] Fix processing of scoped paths in NPM downloads
