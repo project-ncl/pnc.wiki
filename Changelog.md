@@ -59,6 +59,7 @@ See also other related changelogs:
 ## [1.8.0-UNRELEASED]
 ### Added
 - [NCL-5107] Add more user logs about build promotion progress
+- [NCL-5105] Delete build group when a build is cancelled
 
 ## [1.7.5-UNRELEASED]
 
