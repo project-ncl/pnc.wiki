@@ -63,6 +63,9 @@ See also other related changelogs:
 
 ## [1.7.5-UNRELEASED]
 
+### Fixed
+- [NCL-5164]: Do not print user token to logs
+
 ## [1.7.4]
 ### Fixed
 - [NCL-5145] Fix showing promotion validation errors for temporary builds
