@@ -38,6 +38,7 @@ See also other related changelogs:
 - [NCL-4584] Add support for Gradle build type
 - [NCL-4187] Admin endpoints
 - [NCL-4375] Json PATCH support
+- [NCL-4703] Build environment liveness probe
 
 ### Changed
 - [NCL-4077] Send revision information to Maitai and Repour on build configuration creation. This helps syncing only the particular revision provided by the user, avoiding potential merge conflicts with other branches that we do not use for building
