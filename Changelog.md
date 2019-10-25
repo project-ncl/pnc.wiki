@@ -58,13 +58,16 @@ See also other related changelogs:
 - [NCL-4888] Change EXECUTION_ROOT_NAME parameter name to BREW_BUILD_NAME
 
 ## [1.8.0-UNRELEASED]
+### Fixed
+- [NCL-5164]: Do not print user token to logs
+
 ### Added
 - [NCL-5107] Add more user logs about build promotion progress
 - [NCL-5105] Delete build group when a build is cancelled
 - [NCL-4703] Build environment liveness probe
 - [NCL-5106]: Add REST endpoint GET /build-config-set-records/temporary-older-than-timestamp
 - [NCL-5106]: Add REST endpoint GET /build-records/temporary-older-than-timestamp
-- [NCL-5164]: Do not print user token to logs
+
 
 ## [1.7.4]
 ### Fixed
