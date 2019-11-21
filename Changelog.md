@@ -60,6 +60,7 @@ See also other related changelogs:
 ## [1.8.0-UNRELEASED]
 ### Fixed
 - [NCL-5164] Do not print user token to logs
+- [NCL-4611] ProductMilestone version validation is now much more tolerant
 
 ### Added
 - [NCL-5107] Add more user logs about build promotion progress
