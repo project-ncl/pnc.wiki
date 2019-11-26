@@ -69,6 +69,7 @@ See also other related changelogs:
 - [NCL-5106] Add REST endpoint GET /build-config-set-records/temporary-older-than-timestamp
 - [NCL-5106] Add REST endpoint GET /build-records/temporary-older-than-timestamp
 - [NCL-4802] Add REST endpoint to get processed data from tracking report from an external tool
+- Add callback support for endpoints DELETE /build-config-set-records/{id} and /build-records/{id}
 
 ## [1.7.4]
 ### Fixed
