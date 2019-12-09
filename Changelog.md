@@ -61,6 +61,7 @@ See also other related changelogs:
 ### Fixed
 - [NCL-5164] Do not print user token to logs
 - [NCL-4611] ProductMilestone version validation is now much more tolerant
+- [NCL-5360] Fix confusing message when promotion timeout happens
 
 ### Added
 - [NCL-5107] Add more user logs about build promotion progress
