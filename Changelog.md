@@ -62,6 +62,10 @@ See also other related changelogs:
 - [NCL-5164] Do not print user token to logs
 - [NCL-4611] ProductMilestone version validation is now much more tolerant
 - [NCL-5360] Fix confusing message when promotion timeout happens
+- Handle exception in build result collection after build cancellation
+- [NCL-5112] Fix build push wrongly claiming it's in progress when it actually failed
+- [NCL-5263] Fix console error: Cannot read property of undefined
+- [NCL-5351] Try to build an already built BuildRecord throws an NPE
 
 ### Added
 - [NCL-5107] Add more user logs about build promotion progress
@@ -72,6 +76,10 @@ See also other related changelogs:
 - [NCL-4802] Add REST endpoint to get processed data from tracking report from an external tool
 - Add callback support for endpoints DELETE /build-config-set-records/{id} and /build-records/{id}
 - [NCL-5297] Added maintenance mode and announcement banner
+- [NCL-5192] Fix temporary builds falsely rebuilding if there is a newer persistent record
+- [NCL-5184] Query optimization to minimize CPU load and DB usage when hitting */builds endpoints
+- Removed BuildRecords from BuildConfigurationAudited to simplify model and avoid unnecessary queries
+- Optimization of checks done when triggering a build with "Implicit mode" selected (default mode), by reducing the number of queries generated
 
 ## [1.7.4]
 ### Fixed
