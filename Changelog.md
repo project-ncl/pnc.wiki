@@ -66,6 +66,7 @@ See also other related changelogs:
 - [NCL-5112] Fix build push wrongly claiming it's in progress when it actually failed
 - [NCL-5263] Fix console error: Cannot read property of undefined
 - [NCL-5351] Try to build an already built BuildRecord throws an NPE
+- [NCL-5396] Show parent in progress builds in the dependency tree
 
 ### Added
 - [NCL-5107] Add more user logs about build promotion progress
