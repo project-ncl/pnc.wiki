@@ -56,6 +56,7 @@ See also other related changelogs:
 - [NCL-4441] Added REST endpoint to restore a Build Config to a specific audited revision
 - [NCL-4484] rsql also accepts unix-like wildcard characters ('*', '?')
 - [NCL-4888] Change EXECUTION_ROOT_NAME parameter name to BREW_BUILD_NAME
+- [NCL-4766] Change arifact built-by build relationship to N-1
 
 ## [1.8.0-UNRELEASED]
 ### Fixed
