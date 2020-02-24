@@ -70,6 +70,7 @@ See also other related changelogs:
 - [NCL-5396] Show parent in progress builds in the dependency tree
 
 ### Added
+- [NCL-5386] Created new endpoints to speed up the pnc-cli's list-dependency-artifacts calls
 - [NCL-5107] Add more user logs about build promotion progress
 - [NCL-5105] Delete build group when a build is cancelled
 - [NCL-4703] Build environment liveness probe
