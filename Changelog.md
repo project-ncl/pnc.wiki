@@ -39,6 +39,7 @@ See also other related changelogs:
 - [NCL-4187] Admin endpoints
 - [NCL-4375] Json PATCH support
 - [NCL-4703] Build environment liveness probe
+- [NCL-3238] Endpoint for default ALIGNMENT_PARAMETERS 
 
 ### Changed
 - [NCL-4077] Send revision information to Maitai and Repour on build configuration creation. This helps syncing only the particular revision provided by the user, avoiding potential merge conflicts with other branches that we do not use for building
@@ -57,6 +58,7 @@ See also other related changelogs:
 - [NCL-4484] rsql also accepts unix-like wildcard characters ('*', '?')
 - [NCL-4888] Change EXECUTION_ROOT_NAME parameter name to BREW_BUILD_NAME
 - [NCL-4766] Change arifact built-by build relationship to N-1
+- [NCL-3238] Change CUSTOM_PME_PARAMETERS name to ALIGNMENT_PARAMETERS
 
 ## [1.8.0-UNRELEASED]
 ### Fixed
