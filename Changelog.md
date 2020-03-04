@@ -60,7 +60,11 @@ See also other related changelogs:
 - [NCL-4766] Change arifact built-by build relationship to N-1
 - [NCL-3238] Change CUSTOM_PME_PARAMETERS name to ALIGNMENT_PARAMETERS
 
-## [1.8.0-UNRELEASED]
+## [1.8.2-UNRELEASED] - <yyyy>-<mm>-<dd>
+### Added
+- [NCL-5528] Websocket notification for generic settings
+
+## [1.8.1] - 2020-03-02
 ### Fixed
 - [NCL-5164] Do not print user token to logs
 - [NCL-4611] ProductMilestone version validation is now much more tolerant
