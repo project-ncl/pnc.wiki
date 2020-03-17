@@ -40,6 +40,7 @@ See also other related changelogs:
 - [NCL-4375] Json PATCH support
 - [NCL-4703] Build environment liveness probe
 - [NCL-3238] Endpoint for default ALIGNMENT_PARAMETERS 
+- [NCL-5482] Added Generic Setting panel and warning message for maintenance mode
 
 ### Changed
 - [NCL-4077] Send revision information to Maitai and Repour on build configuration creation. This helps syncing only the particular revision provided by the user, avoiding potential merge conflicts with other branches that we do not use for building
@@ -91,6 +92,7 @@ See also other related changelogs:
 - Optimization of checks done when triggering a build with "Implicit mode" selected (default mode), by reducing the number of queries generated
 - [NCL-4455] When builder pod is killed by OpenShift, build status not updated
 - [NCL-4703] Update BuildAgent to send heartbeat to Orchestrator
+- [NCL-5482] Added Generic Setting panel and warning message for maintenance mode
 
 ## [1.7.4]
 ### Fixed
