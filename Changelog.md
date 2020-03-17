@@ -64,6 +64,7 @@ See also other related changelogs:
 ## [1.8.2-UNRELEASED] - <yyyy>-<mm>-<dd>
 ### Added
 - [NCL-5528] Websocket notification for generic settings
+- [NCL-5482] Added Generic Setting panel and warning message for maintenance mode
 
 ## [1.8.1] - 2020-03-02
 ### Fixed
@@ -92,7 +93,6 @@ See also other related changelogs:
 - Optimization of checks done when triggering a build with "Implicit mode" selected (default mode), by reducing the number of queries generated
 - [NCL-4455] When builder pod is killed by OpenShift, build status not updated
 - [NCL-4703] Update BuildAgent to send heartbeat to Orchestrator
-- [NCL-5482] Added Generic Setting panel and warning message for maintenance mode
 
 ## [1.7.4]
 ### Fixed
