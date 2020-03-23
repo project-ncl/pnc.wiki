@@ -93,6 +93,7 @@ See also other related changelogs:
 - Optimization of checks done when triggering a build with "Implicit mode" selected (default mode), by reducing the number of queries generated
 - [NCL-4455] When builder pod is killed by OpenShift, build status not updated
 - [NCL-4703] Update BuildAgent to send heartbeat to Orchestrator
+- Build metrics providing insight into duration of various build phases
 
 ## [1.7.4]
 ### Fixed
