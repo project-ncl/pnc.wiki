@@ -69,6 +69,11 @@ See also other related changelogs:
 ### Changed
 - [NCL-5625] Use by-path promotion for temporary builds instead of group promotion
 
+## [1.8.1.2] - 2020-03-31
+### Fixed
+- Run stop liveness probe before closing the build agent client.
+- Use build agent 0.6.1. (Fixes memory leak)
+
 ## [1.8.1] - 2020-03-02
 ### Fixed
 - [NCL-5164] Do not print user token to logs
