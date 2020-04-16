@@ -60,6 +60,7 @@ See also other related changelogs:
 - [NCL-4888] Change EXECUTION_ROOT_NAME parameter name to BREW_BUILD_NAME
 - [NCL-4766] Change arifact built-by build relationship to N-1
 - [NCL-3238] Change CUSTOM_PME_PARAMETERS name to ALIGNMENT_PARAMETERS
+- [NCL-5634] Default ALIGNMENT_PARAMETERS proposing after build-type edit
 
 ## [1.8.2-UNRELEASED] - <yyyy>-<mm>-<dd>
 ### Added
