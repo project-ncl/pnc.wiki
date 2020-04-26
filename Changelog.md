@@ -70,6 +70,10 @@ See also other related changelogs:
 ### Changed
 - [NCL-5625] Use by-path promotion for temporary builds instead of group promotion
 
+## [1.8.1.3] - 2020-04-22
+### Fixed
+- [NCLSUP-40] Fix logic on how to renew service token
+
 ## [1.8.1.2] - 2020-03-31
 ### Fixed
 - Run stop liveness probe before closing the build agent client.
