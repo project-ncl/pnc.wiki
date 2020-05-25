@@ -62,6 +62,9 @@ See also other related changelogs:
 - [NCL-3238] Change CUSTOM_PME_PARAMETERS name to ALIGNMENT_PARAMETERS
 - [NCL-5634] Default ALIGNMENT_PARAMETERS proposing after build-type edit
 
+### Fixed
+- [NCL-5511] Fixed system-user creation for new users crated in new Keycloak server version.
+
 ## [1.8.2-UNRELEASED] - <yyyy>-<mm>-<dd>
 ### Added
 - [NCL-5528] Websocket notification for generic settings
