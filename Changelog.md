@@ -41,6 +41,7 @@ See also other related changelogs:
 - [NCL-4703] Build environment liveness probe
 - [NCL-5482] Added Generic Setting panel and warning message for maintenance mode
 - [NCL-3239] Made the ALIGNMNET_PARAMETERS to be a default for selected build type
+- [NCL-5711] New `=NOTLIKE=` RSQL operator
 
 ### Changed
 - [NCL-4077] Send revision information to Maitai and Repour on build configuration creation. This helps syncing only the particular revision provided by the user, avoiding potential merge conflicts with other branches that we do not use for building
