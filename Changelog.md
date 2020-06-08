@@ -42,6 +42,7 @@ See also other related changelogs:
 - [NCL-5482] Added Generic Setting panel and warning message for maintenance mode
 - [NCL-3239] Made the ALIGNMNET_PARAMETERS to be a default for selected build type
 - [NCL-5711] New `=NOTLIKE=` RSQL operator
+- [NCL-4950] Improve Products and Projects metadata
 
 ### Changed
 - [NCL-4077] Send revision information to Maitai and Repour on build configuration creation. This helps syncing only the particular revision provided by the user, avoiding potential merge conflicts with other branches that we do not use for building
@@ -65,6 +66,7 @@ See also other related changelogs:
 
 ### Fixed
 - [NCL-5511] Fixed system-user creation for new users crated in new Keycloak server version.
+- [NCL-5527] Adding / Updating a description on build configuration causes a rebuild
 
 ## [1.8.2-UNRELEASED] - <yyyy>-<mm>-<dd>
 ### Added
