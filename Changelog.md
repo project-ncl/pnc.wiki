@@ -63,6 +63,7 @@ See also other related changelogs:
 - [NCL-4766] Change arifact built-by build relationship to N-1
 - [NCL-3238] Change CUSTOM_PME_PARAMETERS name to ALIGNMENT_PARAMETERS
 - [NCL-5634] Default ALIGNMENT_PARAMETERS proposing after build-type edit
+- [NCL-5592] The config structure was simplified to avoid duplicating url properties in multiple module configs
 
 ### Fixed
 - [NCL-5511] Fixed system-user creation for new users crated in new Keycloak server version.
