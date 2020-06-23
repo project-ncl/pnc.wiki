@@ -70,6 +70,11 @@ See also other related changelogs:
 - [NCL-5511] Fixed system-user creation for new users crated in new Keycloak server version.
 - [NCL-5527] Adding / Updating a description on build configuration causes a rebuild
 
+
+### Removed
+- [NCL-5638] Fields Product.productcode and Product.pgmsystemname were dropped
+- [NCL-5799] Fields ProductRelease.downloadUrl, ProductRelease.issueTrackerUrl, ProductMilestone.downloadUrl, ProductMilestone.issueTrackerUrl were dropped
+
 ## [1.8.2-UNRELEASED] - <yyyy>-<mm>-<dd>
 ### Added
 - [NCL-5528] Websocket notification for generic settings
