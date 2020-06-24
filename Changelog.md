@@ -65,6 +65,7 @@ See also other related changelogs:
 - [NCL-5634] Default ALIGNMENT_PARAMETERS proposing after build-type edit
 - [NCL-5592] The config structure was simplified to avoid duplicating url properties in multiple module configs
 - [NCL-5626] Temporary builds deletion now use batch delete in Indy to get better performance
+- [NCL-5807] Better handling of promotion validation errors
 
 ### Fixed
 - [NCL-5511] Fixed system-user creation for new users crated in new Keycloak server version.
