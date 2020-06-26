@@ -84,6 +84,18 @@ See also other related changelogs:
 ### Changed
 - [NCL-5625] Use by-path promotion for temporary builds instead of group promotion
 
+## [1.8.1.7] - Unreleased
+- [NCLSUP-82] Fix logic in implicit dependency check on rebuild
+
+## [1.8.1.6] -2020-06-18
+- [NCLSUP-79] Fix issue where instance of hibernate validator would not be found
+
+## [1.8.1.5] - 2020-06-17
+- [NCLSUP-51] Bump to Indy client 2.2.0 to fix Indy 'apiVersion' unknown issue
+
+## [1.8.1.4] - 2020-06-10
+- [NCLSUP-53] Bump to pnc-build-agent 0.7.0 to fix websocket implementation instance not found
+
 ## [1.8.1.3] - 2020-04-22
 ### Fixed
 - [NCLSUP-40] Fix logic on how to renew service token
