@@ -31,7 +31,17 @@ See also other related changelogs:
 * Causeway: https://github.com/project-ncl/causeway/wiki/Changelog
 * Repour: https://github.com/project-ncl/repour/wiki/Changelog
 
-## [2.0.0-UNRELEASED]
+## [2.0.1] - <yyyy>-<mm>-<dd>
+### Added
+- Section
+
+### Changed
+- Section
+
+### Fixed
+- Section
+
+## [2.0.0] - 2020-08-27
 
 ### Added
 - Added new Rest API
