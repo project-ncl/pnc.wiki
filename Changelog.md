@@ -81,6 +81,7 @@ See also other related changelogs:
 ### Fixed
 - [NCL-5511] Fixed system-user creation for new users crated in new Keycloak server version.
 - [NCL-5527] Adding / Updating a description on build configuration causes a rebuild
+- [NCL-5774] Allow lookup of nonstandard group IDs starting with numbers (e.g. org.123abc)
 
 
 ### Removed
