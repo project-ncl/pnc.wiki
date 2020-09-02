@@ -54,6 +54,7 @@ See also other related changelogs:
 - [NCL-5711] New `=NOTLIKE=` RSQL operator
 - [NCL-4950] Improve Products and Projects metadata
 
+
 ### Changed
 - [NCL-4077] Send revision information to Maitai and Repour on build configuration creation. This helps syncing only the particular revision provided by the user, avoiding potential merge conflicts with other branches that we do not use for building
 - [NCL-4236] Any authenticated user can create/edit/delete stuff. Before it was restricted to authenticated users having 'user' role
