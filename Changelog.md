@@ -33,7 +33,7 @@ See also other related changelogs:
 
 ## [2.0.1] - <yyyy>-<mm>-<dd>
 ### Added
-- [NCL-5990] Add support for git scp-like syntax in scm-repositories
+- [NCL-5990] Add support for git scp-like syntax in scm-repositories (back-end part)
 
 ### Changed
 - Section
