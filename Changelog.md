@@ -39,7 +39,7 @@ See also other related changelogs:
 - Section
 
 ### Fixed
-- Section
+- [NCL-5922] Fixed deletion of temporary builds from Indy.
 
 ## [2.0.0] - 2020-08-27
 
