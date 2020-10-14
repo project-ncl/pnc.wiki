@@ -31,6 +31,11 @@ See also other related changelogs:
 * Causeway: https://github.com/project-ncl/causeway/wiki/Changelog
 * Repour: https://github.com/project-ncl/repour/wiki/Changelog
 
+
+## [Unreleased-master] - <yyyy>-<mm>-<dd>
+### Added
+- [NCL-6158]: Add 'Brew pull active' flag in BuildConfig to indicate whether Brew Pull should be enabled during alignment and build time
+
 ## [2.0.1] - <yyyy>-<mm>-<dd>
 ### Added
 - [NCL-5990] Add support for git scp-like syntax in scm-repositories (back-end part)
