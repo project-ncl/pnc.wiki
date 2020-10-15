@@ -38,14 +38,12 @@ See also other related changelogs:
 
 ### Changed
 - [NCL-6128]: Add LIKE support to filter builds by BuildConfig.name on endpoint /builds
+- [NCL-6158]: Brew Pull is disabled by default for all the existing Build Configs
 
 
 ## [2.0.1] - <yyyy>-<mm>-<dd>
 ### Added
 - [NCL-5990] Add support for git scp-like syntax in scm-repositories (back-end part)
-
-### Changed
-- Section
 
 ### Fixed
 - [NCL-5922] Fixed deletion of temporary builds from Indy.
