@@ -44,6 +44,7 @@ See also other related changelogs:
 ## [2.0.1] - <yyyy>-<mm>-<dd>
 ### Added
 - [NCL-5990] Add support for git scp-like syntax in scm-repositories (back-end part)
+- [NCL-4725] Add gradle plugins repository into build group for Gradle builds
 
 ### Fixed
 - [NCL-5922] Fixed deletion of temporary builds from Indy.
