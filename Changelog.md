@@ -49,6 +49,7 @@ See also other related changelogs:
 ### Fixed
 - [NCL-5922] Fixed deletion of temporary builds from Indy.
 - [NCLSUP-110] Fixed updating of BREW_BUILD_NAME and BREW_BUILD_VERSION build attributes
+- [NCL-6173] Added DELETED artifact quality into artifacts filter
 
 ## [2.0.0] - 2020-08-27
 
