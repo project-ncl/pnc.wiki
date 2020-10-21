@@ -43,13 +43,20 @@ See also other related changelogs:
 
 ## [2.0.1] - <yyyy>-<mm>-<dd>
 ### Added
+- [NCL-6032] PNC should wait for a pod to be available instead of giving a SYSTEM_ERROR after 300s. PNC is now able to retry up to 11 times the creation of builders pods, with an increased timeout of 600s each, reducing manual intervention from users. Also, improved logs will be shown to explain eventual issues (exhausted quota, exhausted capacity, image pull issues, pod  startup issues).
 - [NCL-5990] Add support for git scp-like syntax in scm-repositories (back-end part)
 - [NCL-4725] Add gradle plugins repository into build group for Gradle builds
+- [NCL-6008] Milestone Brewpush not showing brew-url
+- [NCL-6019] Allow system-users to trigger builds when PNC is in maintenance mode
 
 ### Fixed
 - [NCL-5922] Fixed deletion of temporary builds from Indy.
 - [NCLSUP-110] Fixed updating of BREW_BUILD_NAME and BREW_BUILD_VERSION build attributes
 - [NCL-6173] Added DELETED artifact quality into artifacts filter
+- [NCL-6015] Re-add the timed metrics to the REST endpoints to retrieve latency, throughput, error rates
+- [NCL-5960] Group config build history shows builds from beginning to end
+- [NCL-5733] Propagate the change of artifact quality levels (DELETED, BLACKLISTED) to DA 
+
 
 ## [2.0.0] - 2020-08-27
 
