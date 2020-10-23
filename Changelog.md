@@ -44,8 +44,12 @@ See also other related changelogs:
 ## [2.0.1] - <yyyy>-<mm>-<dd>
 ### Added
 - [NCL-6032] PNC should wait for a pod to be available instead of giving a SYSTEM_ERROR after 300s. PNC is now able to retry up to 11 times the creation of builders pods, with an increased timeout of 600s each, reducing manual intervention from users. Also, improved logs are shown to explain eventual issues (exhausted quota, exhausted capacity, image pull issues, pod startup issues).
+- [NCL-5918] Announcement Banner for global notice
 - [NCL-5990] Add support for git scp-like syntax in scm-repositories (back-end part)
 - [NCL-4725] Add gradle plugins repository into build group for Gradle builds
+- [NCL-5952] Group Config actions buttons are missing on Product Version page
+- [NCL-6010] Build Config actions buttons are missing on Product Version page
+- [NCL-5742] Add option to filter by abbreviation to product list view
 - [NCL-6008] Milestone Brewpush not showing brew-url
 - [NCL-6019] Allow system-users to trigger builds when PNC is in maintenance mode
 - [NCL-5681] Show and update Quality levels in the UI
@@ -55,11 +59,19 @@ See also other related changelogs:
 ### Fixed
 - [NCL-5922] Fixed deletion of temporary builds from Indy.
 - [NCLSUP-110] Fixed updating of BREW_BUILD_NAME and BREW_BUILD_VERSION build attributes
+- [NCLSUP-155] Change of build URL in UI breaks links in old JIRAs
+- [NCL-6007] NPE when cancelling a build
+- [NCL-5989] Don't send WS message when SCM is created immediately
+- [NCL-6046] Restore UI shortlink to build config
+- [NCL-5848] Product Version cannot be edited on Group Config Detail page
+- [NCL-6023] Build Tree could not be displayed properly
+- [NCL-6085] A running build can be pushed to brew
+- [NCL-5992] Remove group config submit time
 - [NCL-6173] Added DELETED artifact quality into artifacts filter
 - [NCL-6015] Re-add the timed metrics to the REST endpoints to retrieve latency, throughput, error rates
 - [NCL-5960] Group config build history shows builds from beginning to end
 - [NCL-5733] Propagate the change of artifact quality levels (DELETED, BLACKLISTED) to DA 
-
+- [NCL-6077] Fix error Could not convert object to JSON
 
 ## [2.0.0] - 2020-08-27
 
