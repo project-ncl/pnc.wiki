@@ -72,6 +72,7 @@ See also other related changelogs:
 - [NCL-5960] Group config build history shows builds from beginning to end
 - [NCL-5733] Propagate the change of artifact quality levels (DELETED, BLACKLISTED) to DA 
 - [NCL-6077] Fix error Could not convert object to JSON
+- [NCL-6216] Fixed repo comparison when finding extra repositories to expect null url from Indy
 
 ## [2.0.0] - 2020-08-27
 
