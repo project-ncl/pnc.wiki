@@ -42,6 +42,8 @@ See also other related changelogs:
 
 
 ## [2.0.2] - <yyyy>-<mm>-<dd>
+### Fixed
+- [NCL-6199] repaired artifact/{id}/milestones endpoint
 
 
 ## [2.0.1] - 2020-11-03
@@ -86,7 +88,7 @@ See also other related changelogs:
 - [NCL-4375] Json PATCH support
 - [NCL-4703] Build environment liveness probe
 - [NCL-5482] Added Generic Setting panel and warning message for maintenance mode
-- [NCL-3239] Made the ALIGNMNET_PARAMETERS to be a default for selected build type
+- [NCL-3239] Made the ALIGNMENT_PARAMETERS to be a default for selected build type
 - [NCL-5711] New `=NOTLIKE=` RSQL operator
 - [NCL-4950] Improve Products and Projects metadata
 
