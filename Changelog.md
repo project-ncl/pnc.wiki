@@ -35,6 +35,7 @@ See also other related changelogs:
 ## [Unreleased-master] - <yyyy>-<mm>-<dd>
 ### Added
 - [NCL-6158]: Add 'Brew pull active' flag in BuildConfig to indicate whether Brew Pull should be enabled during alignment and build time
+- [NCL-6011]: Add events for progress of product milestone closing
 
 ### Changed
 - [NCL-6128]: Add LIKE support to filter builds by BuildConfig.name on endpoint /builds
