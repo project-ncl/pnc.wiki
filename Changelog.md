@@ -45,6 +45,7 @@ See also other related changelogs:
 ## [2.0.2] - <yyyy>-<mm>-<dd>
 ### Fixed
 - [NCL-6199] repaired artifact/{id}/milestones endpoint
+- [NCLSUP-202] Fix validation when updating SCM Repository to not conflict with self
 
 
 ## [2.0.1] - 2020-11-03
