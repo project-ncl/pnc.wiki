@@ -46,7 +46,7 @@ See also other related changelogs:
 ### Fixed
 - [NCL-6199] repaired artifact/{id}/milestones endpoint
 - [NCLSUP-202] Fix validation when updating SCM Repository to not conflict with self
-
+- [NCLSUP-213] Fix temp build deletion constraint violation failure because of noRebuildCause links
 
 ## [2.0.1] - 2020-11-03
 ### Added
