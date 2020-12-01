@@ -48,6 +48,9 @@ See also other related changelogs:
 - [NCLSUP-202] Fix validation when updating SCM Repository to not conflict with self
 - [NCLSUP-213] Fix temp build deletion constraint violation failure because of noRebuildCause links
 
+### Changed
+- [NCL-6214] Build Agent - use http callback instead of websocket communication to avoid system error when starting build
+
 ## [2.0.1] - 2020-11-03
 ### Added
 - [NCL-6032] PNC should wait for a pod to be available instead of giving a SYSTEM_ERROR after 300s. PNC is now able to retry up to 11 times the creation of builders pods, with an increased timeout of 600s each, reducing manual intervention from users. Also, improved logs are shown to explain eventual issues (exhausted quota, exhausted capacity, image pull issues, pod startup issues).
