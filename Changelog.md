@@ -41,9 +41,9 @@ See also other related changelogs:
 - [NCL-6128]: Add LIKE support to filter builds by BuildConfig.name on endpoint /builds
 - [NCL-6158]: Brew Pull is disabled by default for all the existing Build Configs
 
-## [2.0.3] - ????
+## [2.0.3] - 2020-12-07
 ### Fixed
-- [NCLSUP-217] Fixes issues where PNC-Orch would sometimes not be able to connect to the build-agent-server. Fixed by checking if the internal service URL is accessible before, and adding retries to upload script
+- [NCLSUP-217] Fixes issues where PNC-Orch would sometimes not be able to connect to the build-agent-server. Fixed by checking if the internal service URL is accessible before
 
 ### Changed
 - [NCL-5662] drastically improve reliability of WebSocketClient in rest-client module
