@@ -45,6 +45,9 @@ See also other related changelogs:
 ### Fixed
 - [NCLSUP-217] Fixes issues where PNC-Orch would sometimes not be able to connect to the build-agent-server. Fixed by checking if the internal service URL is accessible before, and adding retries to upload script
 
+### Changed
+- [NCL-5662] drastically improve reliability of WebSocketClient in rest-client module
+
 ## [2.0.2] - 2020-12-01
 ### Fixed
 - [NCL-6199] repaired artifact/{id}/milestones endpoint
