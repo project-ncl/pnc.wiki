@@ -36,11 +36,16 @@ See also other related changelogs:
 ### Added
 - [NCL-6158]: Add 'Brew pull active' flag in BuildConfig to indicate whether Brew Pull should be enabled during alignment and build time
 - [NCL-6011]: Add events for progress of product milestone closing
+- [NCL-6311]: Retries on openshift object creation
 
 ### Changed
 - [NCL-6128]: Add LIKE support to filter builds by BuildConfig.name on endpoint /builds
 - [NCL-6158]: Brew Pull is disabled by default for all the existing Build Configs
 - [NCL-5738]: Builds are stored using Long GUID which is encoded as numerical Base64 on the REST endpoint
+
+## [2.0.4] - unreleased
+## Added
+- [NCL-6311]: Retries on openshift object creation
 
 ## [2.0.3] - 2020-12-07
 ### Fixed
