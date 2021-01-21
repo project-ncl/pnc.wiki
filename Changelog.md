@@ -37,6 +37,7 @@ See also other related changelogs:
 - [NCL-6158]: Add 'Brew pull active' flag in BuildConfig to indicate whether Brew Pull should be enabled during alignment and build time
 - [NCL-6011]: Add events for progress of product milestone closing
 - [NCL-6311]: Retries on openshift object creation
+- [NCL-6338]: Endpoint for PNC global version setup
 
 ### Changed
 - [NCL-6128]: Add LIKE support to filter builds by BuildConfig.name on endpoint /builds
