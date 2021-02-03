@@ -49,6 +49,9 @@ See also other related changelogs:
 ## Added
 - [NCL-6311]: Retries on openshift object creation
 
+### Changed
+- BuildConflictException now results in status 409 Conflict on REST API
+
 ## [2.0.3] - 2020-12-07
 ### Fixed
 - [NCLSUP-217] Fixes issues where PNC-Orch would sometimes not be able to connect to the build-agent-server. Fixed by checking if the internal service URL is accessible before
