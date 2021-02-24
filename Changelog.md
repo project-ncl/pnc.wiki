@@ -51,6 +51,7 @@ See also other related changelogs:
 
 ### Changed
 - BuildConflictException now results in status 409 Conflict on REST API
+- [NCL-6312] Migrate from openshift-restclient-java to fabric8 to support OCP 4.x
 
 ## [2.0.3] - 2020-12-07
 ### Fixed
