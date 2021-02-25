@@ -38,6 +38,7 @@ See also other related changelogs:
 - [NCL-6011]: Add events for progress of product milestone closing
 - [NCL-6311]: Retries on openshift object creation
 - [NCL-6338]: Endpoint for PNC global version setup
+- [NCL-6415]: Support of RSQL ManyToMany filtering
 
 ### Changed
 - [NCL-6128]: Add LIKE support to filter builds by BuildConfig.name on endpoint /builds
