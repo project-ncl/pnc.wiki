@@ -40,6 +40,7 @@ See also other related changelogs:
 - [NCL-6338]: Endpoint for PNC global version setup
 - [NCL-6415]: Support of RSQL ManyToMany filtering
 - [NCL-6361], [NCL-6367]: Add a new field to the Artifact entity called buildCategory used to differentiate between On-Premise and Managed Service builds
+- [NCL-6405]: Expose Artifact.buildCategories on REST API, preserve backward compatibility of the Java REST client
 - [NCL-6402]: Endpoint for Build Configurations which include the latest build
 
 ### Changed
