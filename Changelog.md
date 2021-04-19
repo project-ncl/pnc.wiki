@@ -48,7 +48,7 @@ See also other related changelogs:
 - [NCL-6158]: Brew Pull is disabled by default for all the existing Build Configs
 - [NCL-5738]: Builds are stored using Long GUID which is encoded as numerical Base64 on the REST endpoint
 - [NCL-6325]: Add failsafe policy on repository creation during the build process
-
+- [NCL-6465] [NCL-6466]: The option to build temporary builds with timestamp alignment was removed
 ## [2.0.4] - unreleased
 ## Added
 - [NCL-6311]: Retries on openshift object creation
