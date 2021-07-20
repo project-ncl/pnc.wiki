@@ -34,9 +34,16 @@ See also other related changelogs:
 
 ## [Unreleased-master] - <yyyy>-<mm>-<dd>
 ### Added
-- [NCL-6158]: Add 'Brew pull active' flag in BuildConfig to indicate whether Brew Pull should be enabled during alignment and build time
+
+### Changed
+
+
+
+## [2.1.0] - 2021-07-20
+## Added
+- [NCL-6158]: Add 'Brew Pull active' flag in Build Config to indicate whether Brew Pull should be enabled during alignment and build time
+- [NCL-6311]: Retries on OpenShift object creation
 - [NCL-6011]: Add events for progress of product milestone closing
-- [NCL-6311]: Retries on openshift object creation
 - [NCL-6338]: Endpoint for PNC global version setup
 - [NCL-6415]: Support of RSQL ManyToMany filtering
 - [NCL-6361], [NCL-6367]: Add a new field to the Artifact entity called buildCategory used to differentiate between On-Premise and Managed Service builds
@@ -44,18 +51,12 @@ See also other related changelogs:
 - [NCL-6402]: Endpoint for Build Configurations which include the latest build
 
 ### Changed
-- [NCL-6128]: Add LIKE support to filter builds by BuildConfig.name on endpoint /builds
+- BuildConflictException now results in status 409 Conflict on REST API
+- [NCL-6312] Migrate from openshift-restclient-java to fabric8 to support OCP 4.x
 - [NCL-6158]: Brew Pull is disabled by default for all the existing Build Configs
 - [NCL-5738]: Builds are stored using Long GUID which is encoded as numerical Base32 on the REST endpoint
 - [NCL-6325]: Add failsafe policy on repository creation during the build process
 - [NCL-6465] [NCL-6466]: The option to build temporary builds with timestamp alignment was removed
-## [2.0.4] - unreleased
-## Added
-- [NCL-6311]: Retries on openshift object creation
-
-### Changed
-- BuildConflictException now results in status 409 Conflict on REST API
-- [NCL-6312] Migrate from openshift-restclient-java to fabric8 to support OCP 4.x
 
 ## [2.0.3] - 2020-12-07
 ### Fixed
@@ -66,6 +67,7 @@ See also other related changelogs:
 
 ## [2.0.2] - 2020-12-01
 ### Fixed
+- [NCL-6128]: Add LIKE support to filter builds by BuildConfig.name on endpoint /builds
 - [NCL-6199] repaired artifact/{id}/milestones endpoint
 - [NCLSUP-202] Fix validation when updating SCM Repository to not conflict with self
 - [NCLSUP-213] Fix temp build deletion constraint violation failure because of noRebuildCause links
