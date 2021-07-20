@@ -71,7 +71,7 @@ See also other related changelogs:
 - [NCL-5738]: Builds are stored using Long GUID which is encoded as numerical Base32 on the REST endpoint
 - [NCL-6325]: Add failsafe policy on repository creation during the build process
 - [NCL-6465] [NCL-6466]: The option to build temporary builds with timestamp alignment was removed
-- [NCL-4404] - Extract Web UI out of Orchestrator repository and deploy to own server
+- [NCL-4404]: Extract Web UI out of Orchestrator repository and deploy to own server
 
 ### Fixed
 - [NCL-5942]: Fix editing Group Configs on Product version page
