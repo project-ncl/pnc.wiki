@@ -41,6 +41,7 @@ See also other related changelogs:
 
 ## [2.1.0] - 2021-07-20
 ## Added
+- [NCL-6157]: Speedup alignment and builds by not using Brew Pull if not necessary
 - [NCL-6158]: Add 'Brew Pull active' flag in Build Config to indicate whether Brew Pull should be enabled during alignment and build time
 - [NCL-6311]: Retries on OpenShift object creation
 - [NCL-6011]: Add events for progress of product milestone closing
@@ -57,6 +58,7 @@ See also other related changelogs:
 - [NCL-5738]: Builds are stored using Long GUID which is encoded as numerical Base32 on the REST endpoint
 - [NCL-6325]: Add failsafe policy on repository creation during the build process
 - [NCL-6465] [NCL-6466]: The option to build temporary builds with timestamp alignment was removed
+- [NCL-4404] - Extract Web UI out of Orchestrator repository and deploy to own server
 
 ## [2.0.3] - 2020-12-07
 ### Fixed
