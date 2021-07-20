@@ -37,7 +37,13 @@ See also other related changelogs:
 
 ### Changed
 
+## [2.1.1] - unreleased
+### Added
+- [NCL-6652]: Add 'purl-spec' field to artifacts metadata
 
+### Changed
+
+### Fixed
 
 ## [2.1.0] - 2021-07-20
 ## Added
@@ -70,7 +76,7 @@ See also other related changelogs:
 ### Fixed
 - [NCL-5942]: Fix editing Group Configs on Product version page
 - [NCL-6064]: Filtering by build config name on Milestone page produces RQL error
-- [NCL-6217]: Unhandled rejection error when add and remove Group Configs at same time
+- [NCL-6217]: Unhandled rejection error when adding and removing Group Configs at same time
 - [NCL-6340]: Filtering requests on buildConfigName on Build page are inconsistent with the rest. ! operator not working
 - [NCL-6370]: UI Build Config Page doesn't scroll versus build page
 - [NCL-6400]: Filtering functionality is broken when enum is used
