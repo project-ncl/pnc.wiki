@@ -46,7 +46,7 @@ See also other related changelogs:
 ### Fixed
 
 ## [2.1.0] - 2021-07-20
-## Added
+### Added
 - [NCL-6157]: Speedup alignment and builds by not using Brew Pull if not necessary
 - [NCL-6158]: Add 'Brew Pull active' flag in Build Config to indicate whether Brew Pull should be enabled during alignment and build time
 - [NCL-6311]: Retries on OpenShift object creation
@@ -66,11 +66,11 @@ See also other related changelogs:
 
 ### Changed
 - BuildConflictException now results in status 409 Conflict on REST API
-- [NCL-6312] Migrate from openshift-restclient-java to fabric8 to support OCP 4.x
+- [NCL-6312]: Migrate from openshift-restclient-java to fabric8 to support OCP 4.x
 - [NCL-6158]: Brew Pull is disabled by default for all the existing Build Configs
 - [NCL-5738]: Builds are stored using Long GUID which is encoded as numerical Base32 on the REST endpoint
 - [NCL-6325]: Add failsafe policy on repository creation during the build process
-- [NCL-6465] [NCL-6466]: The option to build temporary builds with timestamp alignment was removed
+- [NCL-6465], [NCL-6466]: The option to build temporary builds with timestamp alignment was removed
 - [NCL-4404]: Extract Web UI out of Orchestrator repository and deploy to own server
 
 ### Fixed
