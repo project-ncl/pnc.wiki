@@ -47,9 +47,16 @@ See also other related changelogs:
 - [NCL-6011]: Add events for progress of product milestone closing
 - [NCL-6338]: Endpoint for PNC global version setup
 - [NCL-6415]: Support of RSQL ManyToMany filtering
+- [NCL-6341]: Handle Managed Services builds in PNC
 - [NCL-6361], [NCL-6367]: Add a new field to the Artifact entity called buildCategory used to differentiate between On-Premise and Managed Service builds
 - [NCL-6405]: Expose Artifact.buildCategories on REST API, preserve backward compatibility of the Java REST client
 - [NCL-6402]: Endpoint for Build Configurations which include the latest build
+- [NCL-5324]: Add advanced filtering to My Builds on dashboard
+- [NCL-5325]: Add advanced filtering to My Group Builds on dashboard
+- [NCL-6314]: Upload and download retries from and to Build Agent
+- [NCL-5294]: Show milestones / releases of artifacts on artifact detail page of UI
+- [NCL-6324]: Generate source code tarball prior to Brew push
+
 
 ### Changed
 - BuildConflictException now results in status 409 Conflict on REST API
@@ -59,6 +66,15 @@ See also other related changelogs:
 - [NCL-6325]: Add failsafe policy on repository creation during the build process
 - [NCL-6465] [NCL-6466]: The option to build temporary builds with timestamp alignment was removed
 - [NCL-4404] - Extract Web UI out of Orchestrator repository and deploy to own server
+
+### Fixed
+- [NCL-5942]: Fix editing Group Configs on Product version page
+- [NCL-6064]: Filtering by build config name on Milestone page produces RQL error
+- [NCL-6217]: Unhandled rejection error when add and remove Group Configs at same time
+- [NCL-6340]: Filtering requests on buildConfigName on Build page are inconsistent with the rest. ! operator not working
+- [NCL-6370]: UI Build Config Page doesn't scroll versus build page
+- [NCL-6400]: Filtering functionality is broken when enum is used
+
 
 ## [2.0.3] - 2020-12-07
 ### Fixed
