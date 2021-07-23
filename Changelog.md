@@ -41,9 +41,8 @@ See also other related changelogs:
 ### Added
 - [NCL-6652]: Add 'purl-spec' field to artifacts metadata
 
-### Changed
-
 ### Fixed
+- [NCLSUP-404]: Fix pagination and add ordering to /artifacts/filter method used by alignment
 
 ## [2.1.0] - 2021-07-20
 ### Added
