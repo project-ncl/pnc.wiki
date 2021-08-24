@@ -40,6 +40,7 @@ See also other related changelogs:
 ## [2.1.1] - unreleased
 ### Added
 - [NCL-6652]: Add 'purl-spec' field to artifacts metadata
+- [NCL-6196]: Implement UMB notification about finalized analysis of a product
 
 ### Fixed
 - [NCLSUP-404]: Fix pagination and add ordering to /artifacts/filter method used by alignment
