@@ -37,7 +37,7 @@ See also other related changelogs:
 
 ### Changed
 
-## [2.1.2] - 2021-07-23
+## [2.1.2] - UNRELEASED
 ### Fixed
 - [NCLSUP-393]: Fix sorting issue when building group builds
 
