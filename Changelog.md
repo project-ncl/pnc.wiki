@@ -44,6 +44,7 @@ See also other related changelogs:
 
 ### Fixed
 - [NCLSUP-404]: Fix pagination and add ordering to /artifacts/filter method used by alignment
+- [NCLSUP-393]: Fix sorting issue when building group builds
 
 ## [2.1.0] - 2021-07-20
 ### Added
