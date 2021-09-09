@@ -38,6 +38,9 @@ See also other related changelogs:
 ### Changed
 
 ## [2.1.2] - UNRELEASED
+### Added
+-  [NCLSUP-438] Try to get a new JMS connection on Exception
+
 ### Fixed
 - [NCLSUP-393]: Fix sorting issue when building group builds
 
