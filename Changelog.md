@@ -34,6 +34,7 @@ See also other related changelogs:
 
 ## [Unreleased-master] - <yyyy>-<mm>-<dd>
 ### Added
+- [NCLSUP-507] Send revision data to RHPAM when creating new build configurations
 
 ### Changed
 
