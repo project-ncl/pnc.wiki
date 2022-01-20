@@ -38,7 +38,16 @@ See also other related changelogs:
 
 ### Changed
 
-## [2.1.2] - UNRELEASED
+## [2.2.2] - 2022-01-13
+### Fixed
+- [NCLSUP-444] Remove Cache annotations on BuildRecord fields
+
+## [2.2.1] - 2021-11-25
+- Our old BPMN engine Maitai was replaced by a current RHPAM deployment with new and more stable processes
+- A size of our main service Orchestrator was reduced by chopping out various drivers, which are deployed in a stateless way
+- Several retries were added in various places of the build process to add robustness into the process
+
+## [2.1.2] - 2021-10-19
 ### Added
 -  [NCLSUP-438] Try to get a new JMS connection on Exception
 
