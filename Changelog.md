@@ -38,6 +38,10 @@ See also other related changelogs:
 
 ### Changed
 
+## [2.2.3] - to-be-released
+### Fixed
+- [NCLSUP-547] Workaround incorrectly tracked generic downloads in a group
+
 ## [2.2.2] - 2022-01-13
 ### Fixed
 - [NCLSUP-444] Remove Cache annotations on BuildRecord fields
@@ -56,47 +60,47 @@ See also other related changelogs:
 
 ## [2.1.1] - 2021-07-23
 ### Added
-- [NCL-6652]: Add 'purl-spec' field to artifacts metadata
-- [NCL-6196]: Implement UMB notification about finalized analysis of a product
+- [NCL-6652] Add 'purl-spec' field to artifacts metadata
+- [NCL-6196] Implement UMB notification about finalized analysis of a product
 
 ### Fixed
-- [NCLSUP-404]: Fix pagination and add ordering to /artifacts/filter method used by alignment
+- [NCLSUP-404] Fix pagination and add ordering to /artifacts/filter method used by alignment
 
 ## [2.1.0] - 2021-07-20
 ### Added
-- [NCL-6157]: Speedup alignment and builds by not using Brew Pull if not necessary
-- [NCL-6158]: Add 'Brew Pull active' flag in Build Config to indicate whether Brew Pull should be enabled during alignment and build time
-- [NCL-6311]: Retries on OpenShift object creation
-- [NCL-6011]: Add events for progress of product milestone closing
-- [NCL-6338]: Endpoint for PNC global version setup
-- [NCL-6415]: Support of RSQL ManyToMany filtering
-- [NCL-6341]: Handle Managed Services builds in PNC
-- [NCL-6361], [NCL-6367]: Add a new field to the Artifact entity called buildCategory used to differentiate between On-Premise and Managed Service builds
-- [NCL-6405]: Expose Artifact.buildCategories on REST API, preserve backward compatibility of the Java REST client
-- [NCL-6402]: Endpoint for Build Configurations which include the latest build
-- [NCL-5324]: Add advanced filtering to My Builds on dashboard
-- [NCL-5325]: Add advanced filtering to My Group Builds on dashboard
-- [NCL-6314]: Upload and download retries from and to Build Agent
-- [NCL-5294]: Show milestones / releases of artifacts on artifact detail page of UI
-- [NCL-6324]: Generate source code tarball prior to Brew push
+- [NCL-6157] Speedup alignment and builds by not using Brew Pull if not necessary
+- [NCL-6158] Add 'Brew Pull active' flag in Build Config to indicate whether Brew Pull should be enabled during alignment and build time
+- [NCL-6311] Retries on OpenShift object creation
+- [NCL-6011] Add events for progress of product milestone closing
+- [NCL-6338] Endpoint for PNC global version setup
+- [NCL-6415] Support of RSQL ManyToMany filtering
+- [NCL-6341] Handle Managed Services builds in PNC
+- [NCL-6361][NCL-6367] Add a new field to the Artifact entity called buildCategory used to differentiate between On-Premise and Managed Service builds
+- [NCL-6405] Expose Artifact.buildCategories on REST API, preserve backward compatibility of the Java REST client
+- [NCL-6402] Endpoint for Build Configurations which include the latest build
+- [NCL-5324] Add advanced filtering to My Builds on dashboard
+- [NCL-5325] Add advanced filtering to My Group Builds on dashboard
+- [NCL-6314] Upload and download retries from and to Build Agent
+- [NCL-5294] Show milestones / releases of artifacts on artifact detail page of UI
+- [NCL-6324] Generate source code tarball prior to Brew push
 
 
 ### Changed
 - BuildConflictException now results in status 409 Conflict on REST API
-- [NCL-6312]: Migrate from openshift-restclient-java to fabric8 to support OCP 4.x
-- [NCL-6158]: Brew Pull is disabled by default for all the existing Build Configs
-- [NCL-5738]: Builds are stored using Long GUID which is encoded as numerical Base32 on the REST endpoint
-- [NCL-6325]: Add failsafe policy on repository creation during the build process
-- [NCL-6465], [NCL-6466]: The option to build temporary builds with timestamp alignment was removed
-- [NCL-4404]: Extract Web UI out of Orchestrator repository and deploy to own server
+- [NCL-6312] Migrate from openshift-restclient-java to fabric8 to support OCP 4.x
+- [NCL-6158] Brew Pull is disabled by default for all the existing Build Configs
+- [NCL-5738] Builds are stored using Long GUID which is encoded as numerical Base32 on the REST endpoint
+- [NCL-6325] Add failsafe policy on repository creation during the build process
+- [NCL-6465][NCL-6466] The option to build temporary builds with timestamp alignment was removed
+- [NCL-4404] Extract Web UI out of Orchestrator repository and deploy to own server
 
 ### Fixed
-- [NCL-5942]: Fix editing Group Configs on Product version page
-- [NCL-6064]: Filtering by build config name on Milestone page produces RQL error
-- [NCL-6217]: Unhandled rejection error when adding and removing Group Configs at same time
-- [NCL-6340]: Filtering requests on buildConfigName on Build page are inconsistent with the rest. ! operator not working
-- [NCL-6370]: UI Build Config Page doesn't scroll versus build page
-- [NCL-6400]: Filtering functionality is broken when enum is used
+- [NCL-5942] Fix editing Group Configs on Product version page
+- [NCL-6064] Filtering by build config name on Milestone page produces RQL error
+- [NCL-6217] Unhandled rejection error when adding and removing Group Configs at same time
+- [NCL-6340] Filtering requests on buildConfigName on Build page are inconsistent with the rest. ! operator not working
+- [NCL-6370] UI Build Config Page doesn't scroll versus build page
+- [NCL-6400] Filtering functionality is broken when enum is used
 
 
 ## [2.0.3] - 2020-12-07
@@ -108,7 +112,7 @@ See also other related changelogs:
 
 ## [2.0.2] - 2020-12-01
 ### Fixed
-- [NCL-6128]: Add LIKE support to filter builds by BuildConfig.name on endpoint /builds
+- [NCL-6128] Add LIKE support to filter builds by BuildConfig.name on endpoint /builds
 - [NCL-6199] repaired artifact/{id}/milestones endpoint
 - [NCLSUP-202] Fix validation when updating SCM Repository to not conflict with self
 - [NCLSUP-213] Fix temp build deletion constraint violation failure because of noRebuildCause links
