@@ -38,7 +38,11 @@ See also other related changelogs:
 
 ### Changed
 
-## [2.2.3] - to-be-released
+## [2.2.4] - 2022-04-12
+### Fixed
+- [NCLSUP-641] Fix artifact storing memory issues
+
+## [2.2.3] - 2022-02-02
 ### Fixed
 - [NCLSUP-547] Workaround incorrectly tracked generic downloads in a group
 
