@@ -35,7 +35,7 @@ See also other related changelogs:
 ## [Unreleased-master] - <yyyy>-<mm>-<dd>
 ### Added
 - [NCLSUP-507] Send revision data to RHPAM when creating new build configurations
-
+- [NCLSUP-598] Adapt user model for kerberos service account users
 ### Changed
 
 ## [2.2.4] - 2022-04-12
