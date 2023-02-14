@@ -37,6 +37,7 @@ See also other related changelogs:
 - [NCLSUP-507] Send revision data to RHPAM when creating new build configurations
 - [NCLSUP-598] Adapt user model for kerberos service account users
 ### Changed
+- [NCL-6534] Unified error responses for the errors that happen before the builds are added to the queue. All errors result in immediate http error response.
 
 ## [2.2.4] - 2022-04-12
 ### Fixed
